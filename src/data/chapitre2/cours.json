@@ -1,0 +1,21 @@
+[
+ {
+  "titre": "Définition : équation du second degré",
+  "texte": [
+   "Soient a, b et c trois réels avec a ≠ 0. L’équation ax² + bx + c = 0 est dite équation du second degré d’inconnue x."
+  ]
+ },
+ {
+  "titre": "Vocabulaire",
+  "texte": [
+   "• Le réel b² – 4ac est noté Δ et appelé le discriminant de l’équation du second degré ax² + bx + c = 0.",
+   "• a[(x + b/2a)² – (b² – 4ac)/4a²] est appelée la forme canonique de ax² + bx + c."
+  ]
+ },
+ {
+  "titre": "Remarque",
+  "texte": [
+   "Toute solution de l’équation ax² + bx + c = 0 est aussi appelée racine de cette équation."
+  ]
+ }
+]

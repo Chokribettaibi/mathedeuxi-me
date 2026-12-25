@@ -1,0 +1,448 @@
+[
+ {
+  "titre": "Activité 1",
+  "texte": [
+   "IN : entiers naturels ; Z : entiers relatifs ; ID : décimaux ; Q : rationnels ; IR : réels.",
+   "Recopier et compléter le tableau (la croix indique que le nombre appartient à l’ensemble), avec les colonnes IN, Z, ID, Q, IR.",
+   "Lignes : 2,5 (déjà cochée : ID, Q, IR) ; 12 ; –2/3 ; √5 ; –63/7 ; π ; 5/8 ; √3/7"
+  ]
+ },
+ {
+  "titre": "Activité 2",
+  "texte": [
+   "Répondre par vrai ou faux.",
+   "a) √3 ∈ ID ; 5/8 ∈ ID ; –23 ∈ Q ; –23 ∈ Z ; √36 ∉ IN ; 6,13 ∉ ID ; 1,98 ∈ Q ; √7 ∈ Q\n3/11 ∈ Q ; 27/3 ∉ IN ; 2/9 ∈ ID",
+   "b) IN ⊂ ID ; Z ⊂ Q ; Q ⊂ ID ; Q ⊂ IR"
+  ]
+ },
+ {
+  "titre": "Activité 3",
+  "texte": [
+   "1) Calculer 1/2 + 1/3 + 1/6, en déduire sans calcul la valeur de 1/4 + 1/6 + 1/12.",
+   "2) Trouver quatre entiers naturels a, b, c et d distincts tels que 1/a + 1/b + 1/c + 1/d = 1.",
+   "3) Trouver cinq entiers naturels a, b, c, d et e distincts tels que 1/a + 1/b + 1/c + 1/d + 1/e = 1."
+  ]
+ },
+ {
+  "titre": "Activité 4",
+  "texte": [
+   "Quels termes faut-il enlever à la somme 1/2 + 1/4 + 1/6 + 1/8 + 1/10 + 1/12 pour que la somme des termes restants soit égale à 1 ?"
+  ]
+ },
+ {
+  "titre": "Activité 5",
+  "texte": [
+   "Soient a = 4009275/2314756 et b = 847754/489451",
+   "1) Sans faire de calcul, prouver que a ≠ b.\n2) Qu’affiche la calculatrice pour les valeurs de a et b ?\n3) Répondre aux mêmes questions pour a = 51044217/64389876 ; b = 48357083/61000183 et pour a = 8621961/47605467 ; b = 673970/3721272"
+  ]
+ },
+ {
+  "titre": "Activité 6",
+  "texte": [
+   "On demande à un vieillard son âge, il répond :\n« [2 × (–6/11) + (6/11 + 3)/4] / [(10/816) × (–6/11) + (6/11 + 2)/544] ».\nQuel est l’âge du vieillard en années ?"
+  ]
+ },
+ {
+  "titre": "Activité 7",
+  "texte": [
+   "Cocher la case convenable.\nLe produit (1 + 1/2) × (1 + 1/3) × … × (1 + 1/2002) × (1 + 1/2003) vaut\n☐ 2004   ☐ 2003   ☐ 2002   ☐ 1002   ☐ 1001"
+  ]
+ },
+ {
+  "titre": "Activité 8",
+  "texte": [
+   "L’allongement d’un ressort est proportionnel à la masse que l’on suspend à ce ressort. Une masse de 15 g provoque un allongement de 9 mm. Reproduire et compléter le tableau :",
+   "Masse (g) : 15 | 50 | … | 80 | … | 145\nAllongement (mm) : 9 | … | 42 | … | 33 | …"
+  ]
+ },
+ {
+  "titre": "Activité 9",
+  "texte": [
+   "1) Un article qui coûte 32 dinars est soldé à 20 d, 400. Exprimer en pourcentage le solde effectué ?",
+   "2) Un client a obtenu une réduction de 10 d, 500 sur un article de 150 dinars. Quel est le pourcentage de la réduction ?",
+   "3) Un article est mis en vente à 10 dinars. Il subit deux augmentations successives de 10% puis de 20%. Quel est le pourcentage global d’augmentation ?",
+   "4) Un article mis en vente subit une augmentation de 10% puis une réduction et il est revenu au prix initial. Quel est le taux de la réduction ?"
+  ]
+ },
+ {
+  "titre": "Activité 10",
+  "texte": [
+   "1) Le prix H.T (hors taxes) d’un article est 58 dinars. Quel est le prix T.T.C (toutes taxes comprises) pour un taux de T.V.A. de 17% ?",
+   "2) Pour le même taux de T.V.A. un article est vendu à 35 d, 100 T.T.C. Quel est son prix H.T ?"
+  ]
+ },
+ {
+  "titre": "Activité 11",
+  "texte": [
+   "a) Calculer\n(3 – √5)² ; (2 + a√3)² ; (3√2 – 5√6)² ; (2 + a)³ ; (1 – √5)³",
+   "b) Ecrire sous la forme a + b√c, où a, b et c sont des entiers.\n√(14 – 6√5) ; √(3 + 2√2) ; √(28 + 10√3) ; √(21 – 8√5)"
+  ]
+ },
+ {
+  "titre": "Activité 12",
+  "texte": [
+   "a) Calculer mentalement 11² ; 19² ; 29²",
+   "b) Soit x = n(n + 1)(n + 2)(n + 3) + 1 ; n ∈ IN\nCalculer x pour : n = 1 ; n = 2 ; n = 3 ; n = 4",
+   "c) Enoncer une conjecture sur x et la démontrer."
+  ]
+ },
+ {
+  "titre": "Activité 13",
+  "texte": [
+   "a) Calculer mentalement (75895478)² – (75895477) × (75895479)",
+   "b) Vérifier les égalités suivantes\n7² + 7 = 8² – 8 ; 11² + 11 = 12² – 12 ; 29² + 29 = 30² – 30",
+   "c) Peut-on généraliser ce résultat ?"
+  ]
+ },
+ {
+  "titre": "Activité 14",
+  "texte": [
+   "Soit A = 111…11 (n fois le chiffre 1) et B = 100…005 [(n–1) fois le chiffre 0]",
+   "1) Calculer B – 9A.\n2) Montrer que A × B + 1 est un carré parfait."
+  ]
+ },
+ {
+  "titre": "Activité 15",
+  "texte": [
+   "1) Comparer (0,3)² et 0,3.",
+   "2) a étant un réel tel que 0 < a < 1.\na) Observer la figure et exprimer les aires de ABCD et de ABEF en fonction de a.\nb) Exploiter la figure pour comparer a et a².",
+   "3) Prouver que si 0 < a < 1, alors a > a².\n4) Comparer a et a², lorsque a ≥ 1.\n5) Soit a un réel strictement positif. Comparer a et √a pour 0 < a < 1 et pour a ≥ 1.",
+   "6) Comparer\na) √2 – 1 et (√2 – 1)² ; b) 0,34 et √0,34 ; c) √(7/3) et 7/3 ; d) √(1/(1+x²)) et 1/(1+x²)"
+  ],
+  "graph": {
+   "bbox": [
+    -1,
+    7,
+    11,
+    -1
+   ],
+   "points": {
+    "A": [
+     0,
+     5
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     4,
+     5
+    ],
+    "E": [
+     10,
+     0
+    ],
+    "F": [
+     10,
+     5
+    ]
+   },
+   "polygones": [
+    [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     "F"
+    ],
+    [
+     "F",
+     "E"
+    ],
+    [
+     "E",
+     "C"
+    ]
+   ]
+  }
+ },
+ {
+  "titre": "Activité 16",
+  "texte": [
+   "Soit x = 0,999…958 (100 fois le chiffre 9).\nQuel est le 100ème chiffre après la virgule de √x ?"
+  ]
+ },
+ {
+  "titre": "Activité 17",
+  "texte": [
+   "1) Dans la figure 1, les droites (BI) et (AJ) sont parallèles, OI = OJ = 1 et OA = a, avec a > 1.\na) Comparer OA et OB.\nb) Déterminer la distance OB en fonction de a. En déduire une comparaison de a et 1/a, lorsque a > 1.",
+   "2) Exploiter la figure 2 pour comparer a et 1/a, lorsque 0 < a < 1."
+  ],
+  "graph": [
+   {
+    "bbox": [
+     -1,
+     6,
+     8,
+     -1
+    ],
+    "points": {
+     "O": [
+      0,
+      0
+     ],
+     "I": [
+      4,
+      0
+     ],
+     "A": [
+      6.5,
+      0
+     ],
+     "J": [
+      2.6,
+      3.04
+     ],
+     "B": [
+      1.6,
+      1.87
+     ]
+    },
+    "segments": [
+     [
+      "O",
+      "A"
+     ],
+     [
+      "O",
+      "J"
+     ],
+     [
+      "B",
+      "I"
+     ],
+     [
+      "J",
+      "A"
+     ]
+    ]
+   },
+   {
+    "bbox": [
+     -1,
+     9,
+     10,
+     -1
+    ],
+    "points": {
+     "O": [
+      0,
+      0
+     ],
+     "P": [
+      6.5,
+      0
+     ],
+     "Q": [
+      8,
+      0
+     ],
+     "P'": [
+      5.2,
+      6.08
+     ],
+     "Q'": [
+      6.4,
+      7.48
+     ]
+    },
+    "segments": [
+     [
+      "O",
+      "Q"
+     ],
+     [
+      "O",
+      "Q'"
+     ],
+     [
+      "P",
+      "P'"
+     ],
+     [
+      "Q",
+      "Q'"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "titre": "Activité 18",
+  "texte": [
+   "Comparer sans faire de calcul.\na) 23/21 et 86/88 ; b) 0,062/0,07 et 5,34/4,29 ; c) (1 + √3)/(2 – √2) et (3 + √5)/(3 + 2√5)"
+  ]
+ },
+ {
+  "titre": "Activité 19",
+  "texte": [
+   "Soit a un réel tel que –2 ≤ a ≤ 3.\nDéterminer un encadrement de a + 4 ; 2a ; –a ; –3a + 5."
+  ]
+ },
+ {
+  "titre": "Activité 20",
+  "texte": [
+   "Une pièce rectangulaire a une aire comprise entre 16,12 m² et 16,96 m², et une longueur comprise entre 5,2 m et 5,3 m. Donner un encadrement de sa largeur."
+  ]
+ },
+ {
+  "titre": "Activité 21",
+  "texte": [
+   "1) En exploitant la figure, montrer que pour tous réels positifs x et y on a 2xy ≤ x² + y²",
+   "2) Tous les réels considérés sont strictement positifs. Montrer les inégalités suivantes\na) x + 1/x ≥ 2\nb) x/y + y/x ≥ 2\nc) (x + y)(1/x + 1/y) ≥ 4\nd) (a + b + c)(1/a + 1/b + 1/c) ≥ 9"
+  ],
+  "graph": {
+   "bbox": [
+    -1,
+    11,
+    11,
+    -1
+   ],
+   "points": {
+    "A": [
+     0,
+     10
+    ],
+    "D": [
+     10,
+     10
+    ],
+    "C": [
+     10,
+     0
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "L": [
+     3,
+     10
+    ],
+    "K": [
+     10,
+     7
+    ],
+    "J": [
+     7,
+     0
+    ],
+    "I": [
+     0,
+     3
+    ]
+   },
+   "segments": [
+    [
+     "A",
+     "D"
+    ],
+    [
+     "D",
+     "C"
+    ],
+    [
+     "C",
+     "B"
+    ],
+    [
+     "B",
+     "A"
+    ]
+   ],
+   "polygones": [
+    [
+     "I",
+     "L",
+     "K",
+     "J"
+    ]
+   ]
+  }
+ },
+ {
+  "titre": "Activité 22",
+  "texte": [
+   "Soit a et b deux réels strictement positifs.\nMontrer que 1/(a+b) < 1/a + 1/b et que √(a+b) < √a + √b"
+  ]
+ },
+ {
+  "titre": "Activité 23",
+  "texte": [
+   "Montrer que √2003 + √2005 < 2√2004"
+  ]
+ },
+ {
+  "titre": "Activité 24",
+  "texte": [
+   "1) a) Utiliser la figure pour exprimer la distance AB en fonction de a et b. En déduire la distance OC en fonction de a et b.\nb) Exprimer la distance OH en fonction de a et b.\nc) Déterminer la distance CH en fonction de a et b.\nd) En déduire que (a + b)/2 ≥ √(ab). Retrouver ce résultat par le calcul.",
+   "2) Soient a, b et c trois réels positifs. Montrer que (a + b)(b + c)(c + a) ≥ 8abc."
+  ],
+  "graph": {
+   "bbox": [
+    -1,
+    6,
+    11,
+    -1
+   ],
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "H": [
+     2,
+     0
+    ],
+    "O": [
+     5,
+     0
+    ],
+    "B": [
+     10,
+     0
+    ],
+    "C": [
+     2,
+     4
+    ]
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "H",
+     "C"
+    ],
+    [
+     "O",
+     "C"
+    ]
+   ],
+   "demiCercles": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  }
+ },
+ {
+  "titre": "Activité 49",
+  "texte": [
+   "La superficie de la terre est d’environ 5,10 × 10⁸ km² et celle de la TUNISIE est d’environ 1,62 × 10⁵ km². Combien faudrait-il de « TUNISIE » pour couvrir la terre ?"
+  ]
+ }
+]

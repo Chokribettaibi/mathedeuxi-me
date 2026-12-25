@@ -1,0 +1,567 @@
+[
+ {
+  "titre": "Pour démarrer 1 : choisir la ou les affirmations justes",
+  "texte": [
+   "1) 1 ≤ x ≤ 3 équivaut à : A) x ∈ [1 ; 3[  B) x ∈ [1 ; 3]  C) x ∈ ]1 ; 3[",
+   "2) 2 < –5x + 1 ≤ 5 équivaut à : A) x ∈ ]–4/5 ; –1/5]  B) x ∈ ]1/5 ; 1/4]  C) 1 < –5x ≤ 4",
+   "3) x ∈ ]–∞ ; –1[ ∪ [2 ; +∞[ équivaut à : A) x < –1 et x ≥ 2  B) –1 < x ≤ 2  C) x < –1 ou x ≥ 2",
+   "4) x > 1/7 équivaut à : A) 7x > 1  B) 1/x > 7  C) x ∈ ]1/7 ; +∞[",
+   "5) (1 – √3)x > 1 : A) x > 1/(1 – √3)  B) x < 1/(1 – √3)  C) x ∈ ]–∞ ; (–1 – √3)/2["
+  ]
+ },
+ {
+  "titre": "Pour démarrer 2 : une ou plusieurs affirmations sont correctes",
+  "texte": [
+   "1) L’expression x² – y² est\na) égale à (x – y)²  b) égale à (x – y)(x + y)  c) une différence de deux carrés",
+   "2) L’expression (x + √3)² est égale à\na) x² + 3  b) x² + 6x + 9  c) x² + 2√3x + 3",
+   "3) L’expression (x + y)³ est égale à\na) x³ + y³  b) x³ + 3x²y + 3xy² + y³  c) (x + y)(x + y)²",
+   "4) L’expression (x – 2)³ est égale à\na) x³ – 6x² + 12x – 8  b) x³ – 8  c) x³ + 6x² + 12x + 8"
+  ]
+ },
+ {
+  "titre": "Pour démarrer 3 : choisir la ou les bonnes réponses",
+  "texte": [
+   "1) Le réel (–2) est une solution de l’équation\na) 2x(x + 1) = 0  b) x² – 4 = 0  c) (x + 2)(5x + 3) = 0",
+   "2) Pour x = –1, l’expression x² – x + 2 vaut\na) 4  b) 2  c) 0",
+   "3) Le réel (–√3) est une solution de l’inéquation\na) x + 9/5 > 0  b) 4x² + 5x > 0  c) x² < 3"
+  ]
+ },
+ {
+  "titre": "Activité 1",
+  "texte": [
+   "Je pense un nombre, je lui retranche 5, je multiplie le résultat obtenu par 2 puis j’ajoute 6 et je divise le résultat par 5, j’obtiens 2. Quel nombre j’ai pensé ?"
+  ]
+ },
+ {
+  "titre": "Activité 2",
+  "texte": [
+   "Dans la figure, ABCD est un rectangle tel que AB = 2 et BC = 3. M étant un point du segment [AB], on construit le carré MNPA et le rectangle NQCR.",
+   "Où placer le point M pour que le carré MNPA et le rectangle NQCR aient la même aire ?"
+  ],
+  "graph": {
+   "bbox": [
+    -2,
+    3.5,
+    4,
+    -0.5
+   ],
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "C": [
+     2,
+     3
+    ],
+    "D": [
+     0,
+     3
+    ],
+    "M": [
+     1.2,
+     0
+    ],
+    "N": [
+     1.2,
+     1.2
+    ],
+    "P": [
+     0,
+     1.2
+    ],
+    "Q": [
+     2,
+     1.2
+    ],
+    "R": [
+     1.2,
+     3
+    ]
+   },
+   "polygones": [
+    [
+     "A",
+     "M",
+     "N",
+     "P"
+    ],
+    [
+     "N",
+     "Q",
+     "C",
+     "R"
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "A"
+    ]
+   ]
+  }
+ },
+ {
+  "titre": "Activité 3",
+  "texte": [
+   "Quel entier faut-il ajouter au numérateur et au dénominateur de 3/5 pour obtenir 1/2 ?"
+  ]
+ },
+ {
+  "titre": "Activité 4",
+  "texte": [
+   "Dans la figure, AN = x, NC = 5, MN = 8, BC = 13 et la droite (MN) est parallèle à la droite (BC). Déterminer x."
+  ],
+  "graph": {
+   "bbox": [
+    -1,
+    7,
+    8,
+    -1
+   ],
+   "points": {
+    "A": [
+     4,
+     6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     7,
+     0
+    ],
+    "M": [
+     1.54,
+     2.31
+    ],
+    "N": [
+     5.85,
+     2.31
+    ]
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "A"
+    ],
+    [
+     "M",
+     "N"
+    ]
+   ]
+  }
+ },
+ {
+  "titre": "Activité 5",
+  "texte": [
+   "Deux agences A et B de location de voitures présentent les tarifs suivants pour des véhicules identiques :\nAgence A : un forfait de 36 dinars par jour, plus 0 d,450 par km parcouru.\nAgence B : un forfait de 20 dinars par jour, plus 0 d,650 par km parcouru.",
+   "a) Quelle est l’agence qui propose un tarif plus avantageux, selon que l’on doit effectuer dans une journée un parcours de 50 km ou 150 km ?\nb) Soit x le nombre de kilomètres à parcourir dans la journée. Déterminer suivant x l’agence qui propose un tarif plus avantageux."
+  ]
+ },
+ {
+  "titre": "Activité 6",
+  "texte": [
+   "On considère un trapèze ABCD, de hauteur h, de bases AB = 4 et CD = x, avec x > 2. Soit M un point de la base [CD] tel que DM = 2.",
+   "a) Déterminer les réels x tels que l’aire du triangle BMC soit inférieure ou égale à la moitié de l’aire du trapèze ABCD.\nb) Déterminer les réels x tels que l’aire du triangle BMC soit comprise entre le quart et le tiers de l’aire du trapèze ABCD."
+  ],
+  "graph": {
+   "bbox": [
+    -1,
+    5,
+    10,
+    -1
+   ],
+   "points": {
+    "A": [
+     2.5,
+     4
+    ],
+    "B": [
+     6.5,
+     4
+    ],
+    "C": [
+     9,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "M": [
+     2,
+     0
+    ]
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "B",
+     "M"
+    ]
+   ]
+  }
+ },
+ {
+  "titre": "Activité 7",
+  "texte": [
+   "Soit Δ une droite munie d’un repère cartésien (O, OI).\n1) Placer sur Δ les points A, B, C et D d’abscisses respectives –1 ; –2 ; 3 et 5.\n2) Soit M un point de Δ, d’abscisse x. Interpréter en termes de distance : |x + 1| ; |x + 2| ; |x – 3| ; |x – 5|.",
+   "3) a) Déterminer l’ensemble des points M de Δ dont l’abscisse x vérifie |x – 3| = 2.\nb) Représenter sur Δ l’ensemble des points M d’abscisse x tels que |x + 2| ≤ 1/2.\nc) Représenter sur Δ l’ensemble des points M d’abscisse x tels que |x + 1| ≥ 3."
+  ]
+ },
+ {
+  "titre": "Activité 8",
+  "texte": [
+   "Résoudre dans IR.\na) |2x + 3| = 2 ; b) |4x – √2| = 3 ; c) |3 – 4x| = |x – 2√5|\nd) |x + 2| > 1 ; e) |–x + 3| < 2 ; f) |2x + 1| ≤ 3/4 ; |–4x + 5| ≥ 1,8"
+  ]
+ },
+ {
+  "titre": "Activité 9",
+  "texte": [
+   "1) Déterminer les valeurs de x pour lesquelles chaque expression est définie.\na) (x – 1)/(x + 3) ; b) (2x + 1)/x ; c) 2x/(x + 4) ; d) (2x + 3)/(x – 1) ; e) 4x/(2x + 3)",
+   "2) Résoudre dans IR :\na) (x – 1)/(x + 3) = 5/4 ; b) (2x + 1)/x = 2x/(x + 4) ; c) (2x + 3)/(x – 1) = 4x/(2x + 3)"
+  ]
+ },
+ {
+  "titre": "Activité 10",
+  "texte": [
+   "1) Déterminer les valeurs de x pour lesquelles chaque expression est définie.\na) √(x + 1) ; b) √(3 – 2x) ; c) √(x – 4) ; d) √(22 – x) ; e) √|4x + 5|",
+   "2) Résoudre dans IR :\na) √(x + 1) = 2 ; b) √(3 – 2x) = 5 ; c) √(x – 4) = √(22 – x) ; d) √|4x + 5| = 6"
+  ]
+ },
+ {
+  "titre": "Activité 11",
+  "texte": [
+   "1) Pour chacune des expressions suivantes, déterminer les valeurs de x pour lesquelles elle est définie.\na) √(x + 2) ; b) √(1 – 3x) ; c) √(5x – 4) ; d) √(x + 1)",
+   "2) Résoudre dans IR les inéquations suivantes.\na) √(x + 2) > 1 ; b) √(1 – 3x) ≤ √2 ; c) √(5x – 4) ≥ √(x + 1)"
+  ]
+ },
+ {
+  "titre": "Activité 12",
+  "texte": [
+   "Dans la figure, la droite (BC) est parallèle à la droite (DE). Déterminer x.\nSur la figure : AB = x, BD = 9,6, AC = 15, CE = x."
+  ],
+  "graph": {
+   "bbox": [
+    -2,
+    15,
+    26,
+    -2
+   ],
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     12,
+     0
+    ],
+    "D": [
+     21.6,
+     0
+    ],
+    "C": [
+     13.33,
+     6.94
+    ],
+    "E": [
+     24,
+     12.5
+    ]
+   },
+   "segments": [
+    [
+     "A",
+     "D"
+    ],
+    [
+     "A",
+     "E"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "D",
+     "E"
+    ]
+   ]
+  }
+ },
+ {
+  "titre": "Activité 13",
+  "texte": [
+   "Soit ABC un triangle tel que AB = x + 3, AC = 3x + 4 et BC = 2x + 5, où x est un réel positif. Déterminer x pour que ce triangle soit rectangle en A."
+  ]
+ },
+ {
+  "titre": "Activité 14 : forme canonique de ax² + bx + c",
+  "texte": [
+   "1) Vérifier que\na) x² – 6x = (x – 3)² – 9 ; b) 2x² + x = 2[(x + 1/4)² – 1/16]",
+   "2) Ecrire chacune des expressions suivantes sous la forme a[(x + p)² + q], où a, p et q sont des réels.\na) x² – 6x + 1 ; b) 2x² + x + 5 ; c) –3x² + 4x + 7 ; d) –5x² + 10x – 8",
+   "3) Soient a, b, c trois réels avec a ≠ 0.\nMontrer que ax² + bx + c = a[(x + b/2a)² – (b² – 4ac)/4a²]."
+  ]
+ },
+ {
+  "titre": "Activité 15 : méthode géométrique d’Al Khawarizmi",
+  "texte": [
+   "Le mathématicien arabe Al Khawarizmi (780-850), a proposé une méthode géométrique pour résoudre des équations du type x² + bx = c.\nPour résoudre l’équation x² + 10x = 39, il procède de la manière suivante :",
+   "• Il considère un carré de côté x, bordé de deux rectangles de côtés x et 5 (voir la figure).\n• Il exprime de deux façons différentes l’aire A(x) de la partie colorée : c’est d’une part la somme des aires du carré de côté x et des deux rectangles de côtés x et 5 et d’autre part c’est l’aire du grand carré de côté x + 5 moins l’aire du petit carré de côté 5.\nIl obtient l’égalité x² + 10x = (x + 5)² – 25.\n• Il détermine la solution positive de l’équation (x + 5)² – 25 = 39.",
+   "Utiliser la méthode d’Al Khawarizmi, pour déterminer la solution positive de chacune des équations ci-dessous.\na) x² + 4x = 5 ; b) x² + 20x – 156 = 0"
+  ],
+  "graph": {
+   "bbox": [
+    -2,
+    14,
+    22,
+    -2
+   ],
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     7,
+     0
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "D": [
+     0,
+     7
+    ],
+    "E": [
+     7,
+     7
+    ],
+    "F": [
+     12,
+     7
+    ],
+    "G": [
+     0,
+     12
+    ],
+    "H": [
+     7,
+     12
+    ],
+    "I": [
+     12,
+     12
+    ]
+   },
+   "polygones": [
+    [
+     "A",
+     "B",
+     "E",
+     "D"
+    ],
+    [
+     "B",
+     "C",
+     "F",
+     "E"
+    ],
+    [
+     "D",
+     "E",
+     "H",
+     "G"
+    ]
+   ],
+   "segments": [
+    [
+     "H",
+     "I"
+    ],
+    [
+     "I",
+     "F"
+    ]
+   ]
+  }
+ },
+ {
+  "titre": "Activité 16",
+  "texte": [
+   "Un rectangle a pour périmètre 20 cm et pour longueur x cm.",
+   "1) Exprimer, en fonction de x, l’aire a(x) du rectangle.\n2) Déterminer x pour que a(x) = 16 cm².\n3) Ce rectangle peut-il avoir une aire de 30 cm² ?"
+  ]
+ },
+ {
+  "titre": "Activité 17",
+  "texte": [
+   "Une pierre lancée vers le haut atteint à l’instant t (en secondes) une hauteur h(t) (en mètres) telle que h(t) = –(1/2)t² + 3t + 2.",
+   "a) Ecrire h(t) sous forme canonique.\nb) Déterminer la hauteur maximale que la pierre peut atteindre.\nc) Trouver à quel instant la pierre retombe au sol."
+  ]
+ },
+ {
+  "titre": "Activité 18 : solutions d’une équation du second degré",
+  "texte": [
+   "Soit l’équation du second degré ax² + bx + c = 0 et soit Δ = b² – 4ac son discriminant.",
+   "1) Montrer que ax² + bx + c = 0 équivaut à (x + b/2a)² = Δ/4a².\n2) Résoudre dans IR l’équation ax² + bx + c = 0."
+  ]
+ },
+ {
+  "titre": "Activité 19",
+  "texte": [
+   "Résoudre dans IR chacune des équations du second degré suivantes.\na) x² + 2x – 2 = 0 ; b) 5y² – 3y + 1 = 0 ; c) (1/4)z² – √3 z + 3 = 0 ; d) 3t² – 2t = 0"
+  ]
+ },
+ {
+  "titre": "Activité 20 : le discriminant réduit",
+  "texte": [
+   "On considère l’équation du second degré ax² + bx + c = 0. Soit Δ son discriminant.",
+   "a) En posant b = 2b’, vérifier que Δ = 4Δ’, où Δ’ = b’² – ac.\nb) Déterminer suivant le signe de Δ’, le nombre de solutions de l’équation et donner les solutions en fonction de a, b’ et Δ’.\nc) Utiliser le discriminant réduit Δ’ pour résoudre l’équation 5x² – 16x + 3 = 0."
+  ]
+ },
+ {
+  "titre": "Activité 21",
+  "texte": [
+   "Un peintre dispose d’un tissu rectangulaire de longueur 3 m et de largeur 2 m. Sur ce tissu, il veut dessiner deux bandes de même largeur, comme l’indique la figure, de sorte que l’aire des deux bandes soit égale à l’aire de la partie restante. Déterminer la largeur commune convenable."
+  ],
+  "graph": {
+   "bbox": [
+    -0.5,
+    2.3,
+    3.5,
+    -0.3
+   ],
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3,
+     0
+    ],
+    "C": [
+     3,
+     2
+    ],
+    "D": [
+     0,
+     2
+    ],
+    "E": [
+     0.6,
+     0.6
+    ],
+    "F": [
+     3,
+     0.6
+    ],
+    "G": [
+     0.6,
+     2
+    ]
+   },
+   "polygones": [
+    [
+     "A",
+     "B",
+     "F",
+     "E",
+     "G",
+     "D"
+    ]
+   ],
+   "segments": [
+    [
+     "F",
+     "C"
+    ],
+    [
+     "C",
+     "G"
+    ]
+   ]
+  }
+ },
+ {
+  "titre": "Activité 22 : somme et produit des racines",
+  "texte": [
+   "Soit l’équation du second degré ax² + bx + c = 0. On suppose qu’elle admet deux racines x₁ et x₂. Calculer en fonction de a, b et c la somme x₁ + x₂ et le produit x₁ · x₂."
+  ]
+ },
+ {
+  "titre": "Activité 23",
+  "texte": [
+   "Soit A(x) = x² + (√3 – 2)x – 2√3.\n1) Calculer A(2).\n2) En déduire les racines de l’équation A(x) = 0."
+  ]
+ },
+ {
+  "titre": "Activité 24",
+  "texte": [
+   "Pour chacune des équations ci-dessous, vérifier que x₁ est une racine puis déterminer l’autre racine.\na) 2x² – 4x – 6 = 0 et x₁ = 3\nb) x² + 3x + 2 = 0 et x₁ = –2\nc) –4x² + x√3 + 9 = 0 et x₁ = √3"
+  ]
+ },
+ {
+  "titre": "Activité 25",
+  "texte": [
+   "1) Résoudre dans IR l’équation du second degré ax² + bx + c = 0 dans chacun des cas suivants.\n• a + b + c = 0 ; • a – b + c = 0",
+   "2) Résoudre dans IR les équations ci-dessous.\na) 3x² + 5x – 8 = 0 ; b) x² + √3 x + √3 – 1 = 0"
+  ]
+ },
+ {
+  "titre": "Activité 26",
+  "texte": [
+   "a) Déterminer les dimensions d’un terrain rectangulaire de périmètre 122 m et d’aire 900 m².\nb) Existe-t-il un rectangle de périmètre 100 m et d’aire 700 m² ?"
+  ]
+ },
+ {
+  "titre": "Activité 27 : équations se ramenant au second degré",
+  "texte": [
+   "1) Pour chacune des expressions suivantes, déterminer pour quelles valeurs de x elle est définie.\na) x + 1/x + 2 ; b) (x + 2)/(x – 3) ; c) 1/(2x + 1) ; d) √(x – 2) ; e) x + 1 ; f) (2x² + x)/(3x² + x – 4) ; g) 3x⁴ – 5x² + 2"
+  ]
+ }
+]

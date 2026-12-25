@@ -1,0 +1,15 @@
+[
+ {
+  "titre": "Définition : valeur approchée",
+  "texte": [
+   "Soit n un entier. On dit que le nombre décimal a est une valeur approchée à 10ⁿ près du réel b si |b – a| ≤ 10ⁿ.",
+   "Si a < b, on dit que a est une valeur approchée de b à 10ⁿ près par défaut.\nSi a > b, on dit que a est une valeur approchée de b à 10ⁿ près par excès."
+  ]
+ },
+ {
+  "titre": "Remarque : ordre de grandeur",
+  "texte": [
+   "Si a × 10ⁿ est l’écriture scientifique d’un nombre, l’ordre de grandeur de ce nombre est b × 10ⁿ, où b est l’arrondi de a à l’unité."
+  ]
+ }
+]

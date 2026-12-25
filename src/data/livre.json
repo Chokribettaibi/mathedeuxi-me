@@ -1,0 +1,42 @@
+{
+ "titre": "Mathématiques, 2e sciences",
+ "auteur": "Bettaibi Chokri",
+ "sommaire": [
+  {
+   "id": 1,
+   "titre": "Calcul dans IR"
+  },
+  {
+   "id": 2,
+   "titre": "Problèmes du 1er degré et problèmes du second degré"
+  },
+  {
+   "id": 3,
+   "titre": "Notion de polynômes"
+  },
+  {
+   "id": 4,
+   "titre": "Arithmétique"
+  },
+  {
+   "id": 5,
+   "titre": "Calcul vectoriel"
+  },
+  {
+   "id": 6,
+   "titre": "Barycentre"
+  },
+  {
+   "id": 7,
+   "titre": "Translations"
+  },
+  {
+   "id": 8,
+   "titre": "Homothéties"
+  },
+  {
+   "id": 9,
+   "titre": "Rotations"
+  }
+ ]
+}
